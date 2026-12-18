@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-ssr
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+.vite
+qa/screenshots
+qa/node_modules
+/tmp
+dist-native
+release
+qa/artifacts/
+android/.kotlin/

@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-18T18:28:21.341Z",
+  "frequencySource": {
+    "name": "wordfreq 3.1.1 (English best, Zipf 全量排名)",
+    "url": "https://github.com/rspeer/wordfreq",
+    "license": "Apache-2.0（代码）/ CC-BY-SA-4.0（数据）"
+  },
+  "books": [
+    {
+      "id": "gaokao",
+      "name": "高考",
+      "fullName": "高考英语",
+      "englishName": "Gaokao English",
+      "code": "GAOKAO",
+      "tagline": "把散落在真题里的词，一个个捡回来。",
+      "description": "以高考英语 3500 词为底，叠上历年真题核心词与阅读高频词；精选优先解决考前真题里的生词。",
+      "counts": {
+        "selected": 1500,
+        "all": 4196
+      },
+      "selectedLabel": "真题高频精选",
+      "selectedRule": "收录高考历年真题核心高频词与阅读高频词汇中的全部单词词条；不足 1500 个时，按英文词频从高考 3500 词中由高到低补足。",
+      "sources": [
+        {
+          "file": "GaoKao_3500.json",
+          "name": "高考 3500 词",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/GaoKao_3500.json"
+        },
+        {
+          "file": "GaoKaoZhenTiHeXinGaoPin.json",
+          "name": "高考历年真题核心高频",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/GaoKaoZhenTiHeXinGaoPin.json"
+        },
+        {
+          "file": "gaokao-yuedu-gaopin.json",
+          "name": "高考英语阅读高频词汇",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/gaokao-yuedu-gaopin.json"
+        }
+      ]
+    },
+    {
+      "id": "cet4",
+      "name": "四级",
+      "fullName": "大学英语四级",
+      "englishName": "College English Test Band 4",
+      "code": "CET4",
+      "tagline": "四级不难，难的是每次都从 abandon 开始。",
+      "description": "以 CET-4 词表为核心，全部词并入高考阶段全部词汇；适合四级备考，也适合高中词汇衔接复习。",
+      "counts": {
+        "selected": 2607,
+        "all": 5063
+      },
+      "selectedLabel": "四级大纲核心",
+      "selectedRule": "精选 = CET4_T 词表中的全部单词词条（过滤短语与词性缩写）；全部词 = 精选 ∪ 高考全部词（3500 词 + 真题核心 + 阅读高频）。",
+      "sources": [
+        {
+          "file": "CET4_T.json",
+          "name": "CET-4 大学英语四级词库",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/CET4_T.json"
+        },
+        {
+          "file": "GaoKao_3500.json",
+          "name": "高考 3500 词",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/GaoKao_3500.json"
+        },
+        {
+          "file": "GaoKaoZhenTiHeXinGaoPin.json",
+          "name": "高考历年真题核心高频",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/GaoKaoZhenTiHeXinGaoPin.json"
+        },
+        {
+          "file": "gaokao-yuedu-gaopin.json",
+          "name": "高考英语阅读高频词汇",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/gaokao-yuedu-gaopin.json"
+        }
+      ]
+    },
+    {
+      "id": "cet6",
+      "name": "六级",
+      "fullName": "大学英语六级",
+      "englishName": "College English Test Band 6",
+      "code": "CET6",
+      "tagline": "过了四级，再把句子读得更深一点。",
+      "description": "以 CET-6 词表为核心，全部词逐层并入四级与高考基础词汇；适合六级冲刺与长难句阅读。",
+      "counts": {
+        "selected": 2345,
+        "all": 6193
+      },
+      "selectedLabel": "六级大纲核心",
+      "selectedRule": "精选 = CET6_T 词表中的全部单词词条（过滤短语与词性缩写）；全部词 = 精选 ∪ 四级全部词（含高考基础）。",
+      "sources": [
+        {
+          "file": "CET6_T.json",
+          "name": "CET-6 大学英语六级词库",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/CET6_T.json"
+        },
+        {
+          "file": "CET4_T.json",
+          "name": "CET-4 大学英语四级词库",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/CET4_T.json"
+        },
+        {
+          "file": "GaoKao_3500.json",
+          "name": "高考 3500 词",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/GaoKao_3500.json"
+        },
+        {
+          "file": "GaoKaoZhenTiHeXinGaoPin.json",
+          "name": "高考历年真题核心高频",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/GaoKaoZhenTiHeXinGaoPin.json"
+        },
+        {
+          "file": "gaokao-yuedu-gaopin.json",
+          "name": "高考英语阅读高频词汇",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/gaokao-yuedu-gaopin.json"
+        }
+      ]
+    },
+    {
+      "id": "kaoyan",
+      "name": "考研",
+      "fullName": "考研英语",
+      "englishName": "Postgraduate Entrance Exam",
+      "code": "KAOYAN",
+      "tagline": "把长难句里的词，一个个认出来。",
+      "description": "以考研英语词表为核心，全部词逐层并入六级、四级与高考基础词汇；覆盖阅读、完形与写作的常见词。",
+      "counts": {
+        "selected": 3725,
+        "all": 6572
+      },
+      "selectedLabel": "考研核心词",
+      "selectedRule": "精选 = KaoYan_3_T 词表中的全部单词词条（过滤短语与词性缩写）；全部词 = 精选 ∪ 六级全部词（含四级与高考基础）。",
+      "sources": [
+        {
+          "file": "KaoYan_3_T.json",
+          "name": "考研 研究生英语入学考试词库",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/KaoYan_3_T.json"
+        },
+        {
+          "file": "CET6_T.json",
+          "name": "CET-6 大学英语六级词库",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/CET6_T.json"
+        },
+        {
+          "file": "CET4_T.json",
+          "name": "CET-4 大学英语四级词库",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/CET4_T.json"
+        },
+        {
+          "file": "GaoKao_3500.json",
+          "name": "高考 3500 词",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/GaoKao_3500.json"
+        },
+        {
+          "file": "GaoKaoZhenTiHeXinGaoPin.json",
+          "name": "高考历年真题核心高频",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/GaoKaoZhenTiHeXinGaoPin.json"
+        },
+        {
+          "file": "gaokao-yuedu-gaopin.json",
+          "name": "高考英语阅读高频词汇",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/gaokao-yuedu-gaopin.json"
+        }
+      ]
+    },
+    {
+      "id": "ielts",
+      "name": "雅思",
+      "fullName": "雅思英语",
+      "englishName": "International English Language Testing System",
+      "code": "IELTS",
+      "tagline": "从听力场景到学术阅读，把词用进答案里。",
+      "description": "以 IELTS 词表为骨干，全部词并入《雅思词汇真经》、刘洪波 538 考点词与王陆 807 听力词汇；听说读写一起打底。",
+      "counts": {
+        "selected": 3555,
+        "all": 6216
+      },
+      "selectedLabel": "雅思核心词",
+      "selectedRule": "精选 = IELTS_3_T 词表中的全部单词词条（过滤短语与词性缩写）；全部词 = 精选 ∪《雅思词汇真经》∪ 刘洪波 538 考点词 ∪ 王陆 807 听力词汇。",
+      "sources": [
+        {
+          "file": "IELTS_3_T.json",
+          "name": "IELTS 雅思词库",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/IELTS_3_T.json"
+        },
+        {
+          "file": "IELTSVocabularyBible.json",
+          "name": "雅思词汇真经",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/IELTSVocabularyBible.json"
+        },
+        {
+          "file": "IELTSKingLu807.json",
+          "name": "wanglu807 雅思词汇听力第 2 版",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/IELTSKingLu807.json"
+        },
+        {
+          "file": "IELTSLiuHongbo538.json",
+          "name": "刘洪波雅思 538 考点词（文件名 IELTSLiuHongbo538）",
+          "url": "https://github.com/RealKai42/qwerty-learner/blob/06dcad0c3dfc25e709dfe0413483c03d4277f8da/public/dicts/IELTSLiuHongbo538.json"
+        }
+      ]
+    }
+  ]
+}

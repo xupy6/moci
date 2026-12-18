@@ -1,0 +1,124 @@
+{
+  "generatedAt": "2026-12-18T18:28:21.341Z",
+  "source": {
+    "name": "wordfreq",
+    "version": "3.1.1",
+    "url": "https://github.com/rspeer/wordfreq",
+    "license": "Apache-2.0 (code) / CC-BY-SA-4.0 (data)",
+    "wordlist": "en / best (large)",
+    "rankedEntries": 321180,
+    "method": "把 wordfreq 英文 best(large) 词表按 Zipf 频率降序排序（并列按字母序），取 1-based 全量排名作为 freq；1 = 最高频。wordfreq 查不到的个别词按 FrequencyWords en_50k → qwerty-learner coca20000 → 字母序兜底，排名接在全量词表之后。",
+    "fallback": {
+      "frequencywords-en50k": true,
+      "coca20000": true
+    }
+  },
+  "baseSource": {
+    "name": "qwerty-learner",
+    "url": "https://github.com/RealKai42/qwerty-learner",
+    "commit": "06dcad0c3dfc25e709dfe0413483c03d4277f8da",
+    "license": "GPL-3.0"
+  },
+  "fallbackWords": {
+    "alphabetical": [
+      "bereave",
+      "boatrace",
+      "bookrest",
+      "freefone",
+      "gasolene",
+      "gullibly",
+      "handtruck",
+      "overexploit",
+      "overgraze",
+      "predestine",
+      "prefabricate",
+      "revegetate",
+      "ultraclean"
+    ],
+    "wordfreq-zipf": [
+      "bag-packer",
+      "department-store",
+      "double-grill",
+      "english-speaking",
+      "father-in-law",
+      "hard-hoofed",
+      "high-definition",
+      "highly-trained",
+      "little-known",
+      "low-risk",
+      "mid-autumn",
+      "non-active",
+      "non-drinker",
+      "pen-friend",
+      "pencil-box",
+      "pencil-sharpener",
+      "phone-in",
+      "pre-booking",
+      "school-leaver",
+      "self-discipline",
+      "self-funded",
+      "self-sufficient",
+      "service-charge",
+      "seven-screen",
+      "shade-tolerant",
+      "short-day",
+      "sister-in-law",
+      "solar-powered",
+      "telephone-booth",
+      "twenty-first",
+      "waiting-room",
+      "washing-machine",
+      "well-organized",
+      "world-famous",
+      "x-rated",
+      "zebra-crossing"
+    ]
+  },
+  "books": {
+    "gaokao": {
+      "words": 4196,
+      "selected": 1500,
+      "freqSources": {
+        "wordfreq": 4179,
+        "alphabetical": 2,
+        "wordfreq-zipf": 15
+      }
+    },
+    "cet4": {
+      "words": 5063,
+      "selected": 2607,
+      "freqSources": {
+        "wordfreq": 5046,
+        "alphabetical": 2,
+        "wordfreq-zipf": 15
+      }
+    },
+    "cet6": {
+      "words": 6193,
+      "selected": 2345,
+      "freqSources": {
+        "wordfreq": 6175,
+        "alphabetical": 3,
+        "wordfreq-zipf": 15
+      }
+    },
+    "kaoyan": {
+      "words": 6572,
+      "selected": 3725,
+      "freqSources": {
+        "wordfreq": 6553,
+        "alphabetical": 4,
+        "wordfreq-zipf": 15
+      }
+    },
+    "ielts": {
+      "words": 6216,
+      "selected": 3555,
+      "freqSources": {
+        "wordfreq": 6186,
+        "alphabetical": 9,
+        "wordfreq-zipf": 21
+      }
+    }
+  }
+}

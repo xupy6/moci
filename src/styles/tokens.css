@@ -1,0 +1,173 @@
+/* 墨词 Moci · design tokens
+   A warm-paper, ink-first glass system. One terracotta accent carries AI,
+   progress and active states; semantic amber/rust/green live only in feedback.
+   All key pairs are chosen for AA contrast on the paper / ink surfaces. */
+
+:root {
+  color-scheme: light;
+  --font-sans: 'Inter Variable', 'SF Pro Text', -apple-system, BlinkMacSystemFont, 'PingFang SC',
+    'Hiragino Sans GB', 'Noto Sans SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;
+  --font-serif: 'Instrument Serif', 'Iowan Old Style', 'Baskerville', 'Songti SC', 'Noto Serif SC',
+    'Noto Serif CJK SC', 'Times New Roman', serif;
+
+  --paper: #f3ede3;
+  --paper-2: #eae0d2;
+  --ink: #17130f;
+  --ink-2: rgba(23, 19, 15, 0.68);
+  --ink-3: rgba(23, 19, 15, 0.58);
+  --ink-4: rgba(23, 19, 15, 0.26);
+  --ink-5: rgba(23, 19, 15, 0.085);
+  --line: rgba(42, 28, 18, 0.09);
+  --line-2: rgba(42, 28, 18, 0.16);
+  --line-3: rgba(42, 28, 18, 0.25);
+
+  --surface: rgba(255, 251, 244, 0.56);
+  --surface-2: rgba(255, 251, 244, 0.78);
+  --surface-3: rgba(255, 251, 244, 0.93);
+  --surface-soft: rgba(255, 251, 244, 0.36);
+  --surface-solid: #fbf7ef;
+  --surface-sink: rgba(72, 42, 22, 0.055);
+  --glass-border: rgba(255, 248, 237, 0.82);
+  --glass-border-soft: rgba(255, 248, 237, 0.5);
+  --glass-highlight: rgba(255, 252, 246, 0.96);
+
+  --btn-bg: #1b1510;
+  --btn-fg: #fbf5ea;
+  --btn-hover: #2f251c;
+  --btn-soft-bg: rgba(255, 251, 244, 0.62);
+  --btn-soft-fg: var(--ink);
+
+  /* one warm accent: terracotta; strong = AA on paper, fill = AA with accent-fg */
+  --accent: #b4532a;
+  --accent-strong: #96401f;
+  --accent-fg: #fff8ef;
+  --accent-soft: rgba(180, 83, 42, 0.12);
+  --accent-line: rgba(160, 72, 36, 0.38);
+
+  --amber: #b0783a;
+  --amber-ink: #87561d;
+  --amber-soft: rgba(198, 133, 63, 0.14);
+  --amber-line: rgba(173, 107, 38, 0.32);
+
+  --cover-bg: #1b1510;
+  --cover-fg: #fbf4e9;
+  --cover-line: rgba(255, 241, 224, 0.24);
+  --cover-muted: rgba(255, 241, 224, 0.6);
+
+  --dock-bg: rgba(25, 19, 14, 0.86);
+  --dock-border: rgba(255, 238, 218, 0.16);
+  --dock-fg: rgba(255, 244, 231, 0.58);
+  --dock-active-bg: #fbf5ea;
+  --dock-active-fg: #1b1510;
+
+  --scrim: rgba(24, 15, 9, 0.38);
+  --sheet-bg: rgba(252, 247, 239, 0.86);
+  --sheet-bg-strong: rgba(252, 247, 239, 0.96);
+
+  --orb-1: rgba(74, 38, 17, 0.27);
+  --orb-2: rgba(255, 235, 204, 0.96);
+  --orb-3: rgba(207, 137, 82, 0.27);
+  --mono-opacity: 0.07;
+  --grain-opacity: 0.055;
+  --grain-blend: multiply;
+
+  --success: #456b4c;
+  --danger: #9c3a26;
+  --danger-soft: rgba(156, 58, 38, 0.11);
+  --danger-line: rgba(156, 58, 38, 0.3);
+
+  --shadow-card: 0 24px 60px -34px rgba(50, 28, 12, 0.34), 0 2px 8px rgba(50, 28, 12, 0.04);
+  --shadow-float: 0 30px 80px -34px rgba(40, 24, 12, 0.5), 0 2px 10px rgba(40, 24, 12, 0.06);
+  --shadow-soft: 0 10px 30px -20px rgba(50, 28, 12, 0.26);
+  --shadow-inset: inset 0 1px 0 var(--glass-highlight);
+
+  --radius-xs: 12px;
+  --radius-sm: 16px;
+  --radius-md: 22px;
+  --radius-lg: 28px;
+  --radius-xl: 34px;
+  --radius-2xl: 42px;
+  --pill: 999px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --dur: 0.32s;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #0f0c09;
+  --paper-2: #17120e;
+  --ink: #f6efe5;
+  --ink-2: rgba(246, 239, 229, 0.68);
+  --ink-3: rgba(246, 239, 229, 0.6);
+  --ink-4: rgba(246, 239, 229, 0.25);
+  --ink-5: rgba(246, 239, 229, 0.08);
+  --line: rgba(250, 235, 218, 0.09);
+  --line-2: rgba(250, 235, 218, 0.15);
+  --line-3: rgba(250, 235, 218, 0.25);
+
+  --surface: rgba(42, 33, 26, 0.56);
+  --surface-2: rgba(46, 36, 28, 0.78);
+  --surface-3: rgba(52, 41, 32, 0.93);
+  --surface-soft: rgba(255, 245, 232, 0.045);
+  --surface-solid: #1c1612;
+  --surface-sink: rgba(255, 245, 232, 0.05);
+  --glass-border: rgba(255, 240, 222, 0.14);
+  --glass-border-soft: rgba(255, 240, 222, 0.08);
+  --glass-highlight: rgba(255, 246, 235, 0.13);
+
+  --btn-bg: #f4eadc;
+  --btn-fg: #1a1410;
+  --btn-hover: #fff8ee;
+  --btn-soft-bg: rgba(255, 245, 232, 0.08);
+  --btn-soft-fg: var(--ink);
+
+  --accent: #d98f61;
+  --accent-strong: #efb68f;
+  --accent-fg: #1a110b;
+  --accent-soft: rgba(226, 160, 116, 0.16);
+  --accent-line: rgba(226, 160, 116, 0.4);
+
+  --amber: #e0b277;
+  --amber-ink: #e7bb84;
+  --amber-soft: rgba(226, 180, 119, 0.14);
+  --amber-line: rgba(226, 180, 119, 0.32);
+
+  --cover-bg: #1b1511;
+  --cover-fg: #fbf4e9;
+  --cover-line: rgba(255, 241, 224, 0.22);
+  --cover-muted: rgba(255, 241, 224, 0.6);
+
+  --dock-bg: rgba(22, 17, 13, 0.88);
+  --dock-border: rgba(255, 238, 218, 0.14);
+  --dock-fg: rgba(255, 244, 231, 0.62);
+  --dock-active-bg: #fbf5ea;
+  --dock-active-fg: #1b1510;
+
+  --scrim: rgba(6, 4, 2, 0.6);
+  --sheet-bg: rgba(28, 22, 17, 0.86);
+  --sheet-bg-strong: rgba(28, 22, 17, 0.96);
+
+  --orb-1: rgba(255, 191, 135, 0.15);
+  --orb-2: rgba(165, 103, 62, 0.16);
+  --orb-3: rgba(255, 181, 122, 0.08);
+  --mono-opacity: 0.085;
+  --grain-opacity: 0.08;
+  --grain-blend: soft-light;
+
+  --success: #a9c8a1;
+  --danger: #ef9b84;
+  --danger-soft: rgba(239, 155, 132, 0.14);
+  --danger-line: rgba(239, 155, 132, 0.35);
+
+  --shadow-card: 0 28px 70px -36px rgba(0, 0, 0, 0.85), 0 2px 10px rgba(0, 0, 0, 0.3);
+  --shadow-float: 0 32px 90px -30px rgba(0, 0, 0, 0.9), 0 2px 10px rgba(0, 0, 0, 0.4);
+  --shadow-soft: 0 12px 34px -22px rgba(0, 0, 0, 0.7);
+  --shadow-inset: inset 0 1px 0 var(--glass-highlight);
+}

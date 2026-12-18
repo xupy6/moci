@@ -1,0 +1,366 @@
+/* 墨词 · warm accent layer
+   Loaded after page styles. Terracotta marks AI, progress and active choices;
+   amber / rust / olive appear only as feedback semantics. Paper stays quiet. */
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+.eyebrow::before {
+  background: var(--accent);
+  opacity: 1;
+}
+
+.ambient-mono {
+  color: var(--accent);
+}
+
+.ring-value {
+  stroke: var(--accent);
+}
+
+.tag-solid {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+.brandmark-tile {
+  position: relative;
+}
+
+.brandmark-tile::after {
+  content: '';
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--btn-bg) 82%, transparent);
+}
+
+.brandmark-sm .brandmark-tile::after {
+  top: 5px;
+  right: 5px;
+  width: 3px;
+  height: 3px;
+  box-shadow: none;
+}
+
+.brandmark-lg .brandmark-tile::after {
+  top: 9px;
+  right: 9px;
+  width: 5px;
+  height: 5px;
+}
+
+.icon-btn:hover {
+  color: var(--accent-strong);
+  border-color: var(--accent-line);
+}
+
+/* Home -------------------------------------------------------------- */
+
+.home-hero-num {
+  color: var(--accent);
+}
+
+.home-plan-label::before {
+  background: var(--accent);
+}
+
+.home-ledger-item:first-child .home-ledger-num {
+  color: var(--accent-strong);
+}
+
+.home-week-day.is-today .home-week-count {
+  color: var(--accent-strong);
+}
+
+.home-week-day.is-today .home-week-bar {
+  background: var(--accent);
+}
+
+.home-week-day.is-today.is-empty .home-week-bar {
+  background: var(--accent-line);
+}
+
+.home-week-day.is-today .home-week-label {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+.home-bar > span {
+  background: var(--accent);
+}
+
+/* Library / book ---------------------------------------------------- */
+
+.lib-head-num {
+  color: var(--accent);
+}
+
+.book-cover-wrap[data-book-cover='gaokao'] {
+  --cover-bg: #9a4322;
+  --cover-fg: #fbf4e9;
+  --cover-line: rgba(255, 241, 224, 0.28);
+  --cover-muted: rgba(255, 241, 224, 0.64);
+}
+
+.book-cover-wrap[data-book-cover='cet4'] {
+  --cover-bg: #8a5630;
+  --cover-fg: #fbf4e9;
+  --cover-line: rgba(255, 241, 224, 0.28);
+  --cover-muted: rgba(255, 241, 224, 0.64);
+}
+
+.book-cover-wrap[data-book-cover='cet6'] {
+  --cover-bg: #73453a;
+  --cover-fg: #fbf4e9;
+  --cover-line: rgba(255, 241, 224, 0.28);
+  --cover-muted: rgba(255, 241, 224, 0.64);
+}
+
+.book-cover-wrap[data-book-cover='kaoyan'] {
+  --cover-bg: #1b1510;
+  --cover-fg: #fbf4e9;
+  --cover-line: rgba(255, 241, 224, 0.24);
+  --cover-muted: rgba(255, 241, 224, 0.6);
+}
+
+.book-cover-wrap[data-book-cover='ielts'] {
+  --cover-bg: #5b5636;
+  --cover-fg: #fbf4e9;
+  --cover-line: rgba(255, 241, 224, 0.28);
+  --cover-muted: rgba(255, 241, 224, 0.64);
+}
+
+.book-option.is-active {
+  background: var(--accent);
+  color: var(--accent-fg);
+  box-shadow: 0 16px 32px -20px rgba(112, 45, 18, 0.62);
+}
+
+.book-option.is-active:hover {
+  background: var(--accent-strong);
+}
+
+.book-option.is-active .book-option-icon {
+  background: color-mix(in srgb, var(--accent-fg) 16%, transparent);
+  color: var(--accent-fg);
+}
+
+.book-option.is-active .book-option-sub {
+  color: var(--accent-fg);
+}
+
+.book-bar > span {
+  background: var(--accent);
+}
+
+.wl-ai {
+  background: var(--accent);
+  color: var(--accent-fg);
+  box-shadow: 0 12px 26px -16px rgba(112, 45, 18, 0.6);
+}
+
+.wl-ai:hover {
+  background: var(--accent-strong);
+}
+
+.wl-mark--mastered {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+.wl-row-main:hover .wl-word {
+  color: var(--accent-strong);
+}
+
+/* Study ------------------------------------------------------------- */
+
+.study-ai-btn {
+  background: var(--accent);
+  color: var(--accent-fg);
+  box-shadow: 0 16px 32px -18px rgba(112, 45, 18, 0.62), inset 0 1px 0 rgba(255, 250, 242, 0.18);
+}
+
+.study-ai-btn:hover {
+  background: var(--accent-strong);
+}
+
+.study-progress-fill {
+  background: var(--accent);
+}
+
+.study-rate--good {
+  background: var(--accent);
+  color: var(--accent-fg);
+  box-shadow: 0 18px 38px -20px rgba(112, 45, 18, 0.66), inset 0 1px 0 rgba(255, 250, 242, 0.18);
+}
+
+.study-rate--good:hover {
+  background: var(--accent-strong);
+}
+
+.study-rate--good .study-rate-hint {
+  color: var(--accent-fg);
+}
+
+.study-rate--hard {
+  background: var(--amber-soft);
+  border-color: var(--amber-line);
+}
+
+.study-rate--hard:hover {
+  background: color-mix(in srgb, var(--amber-soft) 72%, var(--amber-line));
+}
+
+.study-rate--hard .study-rate-hint {
+  color: var(--amber-ink);
+}
+
+.study-rate--again {
+  border-color: var(--danger-line);
+  color: var(--danger);
+}
+
+.study-rate--again:hover {
+  background: var(--danger-soft);
+}
+
+.study-rate--again .study-rate-hint {
+  color: var(--danger);
+}
+
+.study-mode-tag.is-review {
+  border-color: var(--accent-line);
+  color: var(--accent-strong);
+}
+
+/* AI tutor ---------------------------------------------------------- */
+
+.ai-brand {
+  color: var(--accent-strong);
+}
+
+.ai-brand svg {
+  color: var(--accent);
+}
+
+.ai-status--connected {
+  color: var(--accent-strong);
+}
+
+.ai-chip[aria-pressed='true'] {
+  background: var(--accent);
+  color: var(--accent-fg);
+  box-shadow: 0 10px 24px -14px rgba(112, 45, 18, 0.62);
+}
+
+.ai-chip[aria-pressed='true']:hover {
+  background: var(--accent-strong);
+}
+
+.ai-send {
+  background: var(--accent);
+  color: var(--accent-fg);
+  box-shadow: 0 14px 28px -16px rgba(112, 45, 18, 0.62), inset 0 1px 0 rgba(255, 250, 242, 0.18);
+}
+
+.ai-send:hover:not(:disabled) {
+  background: var(--accent-strong);
+}
+
+.ai-word {
+  border-bottom-color: var(--accent-line);
+}
+
+.ai-word:hover {
+  background: var(--accent-soft);
+  border-bottom-color: var(--accent);
+}
+
+.ai-word:active {
+  background: var(--accent-soft);
+}
+
+.ai-send--stop {
+  background: transparent;
+  color: var(--accent-strong);
+  border-color: var(--accent-line);
+  box-shadow: none;
+}
+
+.ai-send--stop:hover:not(:disabled) {
+  background: var(--accent-soft);
+}
+
+/* Profile ----------------------------------------------------------- */
+
+.profile-page {
+  --sw-track-on: var(--accent);
+  --sw-knob-on: var(--accent-fg);
+}
+
+.profile-head-mark {
+  color: var(--accent);
+  opacity: 0.1;
+}
+
+.profile-avatar {
+  background: var(--accent);
+  color: var(--accent-fg);
+  box-shadow: 0 12px 28px -14px rgba(112, 45, 18, 0.6), inset 0 1px 0 rgba(255, 250, 242, 0.2);
+}
+
+.profile-today-bar span {
+  background: var(--accent);
+}
+
+.profile-card-icon {
+  color: var(--accent-strong);
+  background: var(--accent-soft);
+  border-color: var(--accent-line);
+}
+
+.profile-plan:hover > svg {
+  color: var(--accent);
+}
+
+.profile-ai-badge.profile-ai-online {
+  background: var(--accent);
+  border-color: transparent;
+  color: var(--accent-fg);
+}
+
+.profile-ai-refresh {
+  color: var(--accent-strong);
+}
+
+.profile-sync-card {
+  background:
+    radial-gradient(120% 120% at 88% 0%, rgba(214, 143, 95, 0.32) 0%, transparent 56%),
+    #1b1510;
+  border-color: rgba(255, 239, 220, 0.16);
+}
+
+.profile-sync-art {
+  color: rgba(255, 226, 200, 0.08);
+}
+
+.profile-version {
+  color: var(--accent-strong);
+}
+
+.profile-action-row:hover .profile-action-icon {
+  color: var(--accent-strong);
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+}
+
+.profile-footer {
+  color: var(--accent-strong);
+}

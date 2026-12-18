@@ -1,0 +1,14 @@
+{
+  "name": "moci-qa",
+  "private": true,
+  "type": "module",
+  "description": "Independent QA harness for 墨词 Moci. Does not touch app sources. Dependencies are optional if shared packages are present on this machine.",
+  "scripts": {
+    "probe": "node env-probe.mjs",
+    "audit:data": "node verify-data.mjs",
+    "audit:ui": "node ui-audit.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.1"
+  }
+}

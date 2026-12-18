@@ -1,0 +1,345 @@
+/* 墨词 Moci · 复习页。标题、一个数字、一句话都不多的入口。 */
+
+.review-page {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding-top: 6px;
+}
+
+.review-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.review-title {
+  margin: 0 0 24px;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(44px, 11vw, 76px);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.review-count-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px 30px;
+}
+
+.review-count-block {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.review-count-num {
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(96px, 12vw, 152px);
+  line-height: 0.78;
+  letter-spacing: -0.035em;
+  font-variant-numeric: lining-nums;
+}
+
+.review-count-copy {
+  color: var(--ink-2);
+  font-size: 11.5px;
+  font-weight: 560;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.review-start {
+  gap: 8px;
+}
+
+/* Preview card ------------------------------------------------------ */
+
+.review-preview {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  padding: 20px 22px 16px;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--glass-border);
+  background: var(--surface-solid);
+  box-shadow: var(--shadow-card), var(--shadow-inset);
+}
+
+.review-preview-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2px;
+}
+
+.review-preview-label {
+  color: var(--ink-2);
+  font-size: 9.5px;
+  font-weight: 640;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.review-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.review-row:first-child {
+  border-top: 0;
+}
+
+.review-row-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 0;
+  color: inherit;
+}
+
+.review-row-word {
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 1.08;
+  letter-spacing: -0.012em;
+  overflow-wrap: anywhere;
+}
+
+.review-row-main:hover .review-row-word {
+  text-decoration: underline;
+  text-decoration-color: var(--ink-4);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.review-row-def {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--ink-2);
+  font-size: 11.5px;
+  line-height: 1.55;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.review-row-book {
+  color: var(--ink-2);
+  font-size: 9px;
+  font-weight: 620;
+  letter-spacing: 0.1em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.review-row-ai {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  transition: background 0.2s, transform 0.2s var(--ease-out);
+}
+
+.review-row-ai svg {
+  width: 16px;
+  height: 16px;
+  stroke-width: 1.7;
+}
+
+.review-row-ai:hover {
+  background: var(--ink-5);
+}
+
+.review-row-ai:active {
+  transform: scale(0.92);
+}
+
+.review-more {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 4px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-2);
+  font-size: 11.5px;
+  font-weight: 560;
+  transition: color 0.2s;
+}
+
+.review-more:hover {
+  color: var(--ink);
+}
+
+.review-more svg {
+  width: 13px;
+  height: 13px;
+  transition: transform 0.22s var(--ease-out);
+}
+
+.review-more:hover svg {
+  transform: translateX(3px);
+}
+
+/* Empty ------------------------------------------------------------- */
+
+.review-page--empty {
+  align-items: center;
+  text-align: center;
+}
+
+.review-page--empty .review-hero {
+  align-items: center;
+  max-width: 680px;
+}
+
+.review-page--empty .review-count-row {
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.review-page--empty .review-count-block {
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.review-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  max-width: 100%;
+}
+
+.review-next {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 11.5px;
+  line-height: 1.6;
+}
+
+.review-next strong {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 560;
+}
+
+.review-empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Desktop ----------------------------------------------------------- */
+
+@media (min-width: 1024px) {
+  .review-page {
+    display: grid;
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr);
+    align-items: center;
+    gap: clamp(32px, 5vw, 76px);
+    min-height: calc(100dvh - 126px);
+    padding-top: 0;
+  }
+
+  .review-title {
+    margin-bottom: 28px;
+    font-size: clamp(56px, 5.4vw, 80px);
+  }
+
+  .review-count-num {
+    font-size: clamp(112px, 10.5vw, 160px);
+  }
+
+  .review-preview {
+    padding: 24px 26px 18px;
+  }
+
+  .review-page--empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100dvh - 126px);
+  }
+
+  .review-page--empty .review-title {
+    margin-bottom: 22px;
+    font-size: clamp(56px, 5vw, 74px);
+  }
+}
+
+@media (max-width: 380px) {
+  .review-title {
+    margin-bottom: 18px;
+    font-size: clamp(38px, 12vw, 46px);
+  }
+
+  .review-count-row {
+    gap: 14px 18px;
+  }
+
+  .review-count-num {
+    font-size: 88px;
+  }
+
+  .review-preview {
+    padding: 16px 16px 12px;
+    border-radius: var(--radius-lg);
+  }
+
+  .review-row-word {
+    font-size: 23px;
+  }
+
+  .review-row {
+    gap: 8px;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .review-preview {
+    border-color: var(--ink-2);
+  }
+
+  .review-count-copy,
+  .review-row-def,
+  .review-row-book,
+  .review-next {
+    color: var(--ink);
+  }
+}
